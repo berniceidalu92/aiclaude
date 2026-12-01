@@ -1,6 +1,6 @@
 # HARPY EAGLES NEVER MISS — Description & Tags
 
-Estimated length: 11:50 (76 beats + 2 B-roll clips). Chapter times are estimates. Send me the final edit length and I'll rescale them, then spot-check a couple before publishing.
+Final edit: 11:31. Chapter times are scaled to the final length (±5 seconds); spot-check a couple before publishing.
 
 ## Title
 Harpy Eagles Never Miss. Then They Met Her.
@@ -19,12 +19,12 @@ She has no claws, no teeth to fight with, and no one coming to help. All she has
 
 ⏱️ CHAPTERS
 0:00 Harpy Eagles Never Miss
-1:00 Left Behind
-2:30 The Treetop
-4:30 The Vines
-6:20 The River Jump
-8:35 The Palms
-10:40 Together
+0:58 Left Behind
+2:26 The Treetop
+4:23 The Vines
+6:10 The River Jump
+8:21 The Palms
+10:23 Together
 
 🐾 Subscribe to Nature's Coliseum for more true-to-life stories from the wild.
 
