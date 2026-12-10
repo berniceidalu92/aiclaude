@@ -192,17 +192,17 @@ NARRATION: The other one is left alone, crying.
 SHOT: TELE: the leopard turns to the edge of the cliff, the chick in its mouth.
 NARRATION: It turns for the edge.
 
-SHOT: TELE: the mother lunges at the leopard; it drops the chick onto the ledge, unhurt, and turns on her, snarling.
-NARRATION: The mother lunges. It drops the chick… and turns on her.
+SHOT: TELE: the father lunges in at the leopard; it drops the chick onto the ledge, unhurt, and turns on him, snarling.
+NARRATION: Then the father lunges in. It drops the chick… and turns on him.
 
-SHOT: TELE: at the edge of the ledge, the leopard crouches to strike the mother while the chick scrambles back to the nest.
-NARRATION: The chick scrambles back to the nest. Now the leopard wants her instead.
+SHOT: TELE: the leopard rears up, swiping at the father as he beats his wings in its face, while the chick scrambles back to the nest.
+NARRATION: The chick scrambles back to the nest. The leopard turns all its fury on him.
 
-SHOT: TELE: high above, a dark shape folds its wings and drops.
-NARRATION: Then a shadow falls out of the sky.
+SHOT: TELE: the father climbs above the ledge and folds his wings.
+NARRATION: He climbs. And folds his wings.
 
-SHOT: SLOW (slow-motion beat 1 of 2): the father dives into the leopard's back talons-first and knocks it away from the mother.
-NARRATION: The father hits it at full speed.
+SHOT: SLOW (slow-motion beat 1 of 2): the father dives into the leopard's back talons-first and knocks it toward the edge.
+NARRATION: The second strike hits it at full speed.
 
 ---
 
