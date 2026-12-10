@@ -108,13 +108,13 @@ The other one is left alone, crying.
 
 It turns for the edge.
 
-Then the father lunges in. It drops the chick… and turns on him.
+The mother lunges. It drops the chick… and turns on her.
 
-The chick scrambles back to the nest. The leopard turns all its fury on him.
+The chick scrambles back to the nest. Now the leopard wants her instead.
 
-He climbs. And folds his wings.
+Then a shadow falls out of the sky.
 
-The second strike hits it at full speed.
+The father hits it at full speed.
 
 Both chicks are back in the nest. Unhurt.
 
