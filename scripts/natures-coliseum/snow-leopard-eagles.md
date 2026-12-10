@@ -192,24 +192,24 @@ NARRATION: The other one is left alone, crying.
 SHOT: TELE: the leopard turns to the edge of the cliff, the chick in its mouth.
 NARRATION: It turns for the edge.
 
-SHOT: TELE: the mother slams onto the leopard's back, talons in its fur.
-NARRATION: The mother lands on its back. All talons.
+SHOT: TELE: the mother lunges at the leopard; it drops the chick onto the ledge, unhurt, and turns on her, snarling.
+NARRATION: The mother lunges. It drops the chick… and turns on her.
 
-SHOT: TELE: the leopard staggers at the edge but doesn't let go.
-NARRATION: It staggers at the edge. It won't let go.
+SHOT: TELE: at the edge of the ledge, the leopard crouches to strike the mother while the chick scrambles back to the nest.
+NARRATION: The chick scrambles back to the nest. Now the leopard wants her instead.
 
 SHOT: TELE: high above, a dark shape folds its wings and drops.
 NARRATION: Then a shadow falls out of the sky.
 
-SHOT: SLOW (slow-motion beat 1 of 2): the father dives into the leopard's back talons-first; its jaws open and the chick drops back onto the ledge, unhurt.
-NARRATION: The father hits it at full speed. It drops the chick.
+SHOT: SLOW (slow-motion beat 1 of 2): the father dives into the leopard's back talons-first and knocks it away from the mother.
+NARRATION: The father hits it at full speed.
 
 ---
 
 ## ROUND 5 — THE CHASE (CLIMAX)
 
-SHOT: TELE: the chick tumbles back into the nest and the mother covers it with her wings.
-NARRATION: The chick lands in the nest. Unhurt.
+SHOT: TELE: the mother spreads her wings over both chicks in the nest.
+NARRATION: Both chicks are back in the nest. Unhurt.
 
 SHOT: TELE: the leopard leaps off the ledge onto the rocks below, fleeing; the father wheels after it.
 NARRATION: The snow leopard runs. The father isn't finished.

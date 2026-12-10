@@ -108,15 +108,15 @@ The other one is left alone, crying.
 
 It turns for the edge.
 
-The mother lands on its back. All talons.
+The mother lunges. It drops the chick… and turns on her.
 
-It staggers at the edge. It won't let go.
+The chick scrambles back to the nest. Now the leopard wants her instead.
 
 Then a shadow falls out of the sky.
 
-The father hits it at full speed. It drops the chick.
+The father hits it at full speed.
 
-The chick lands in the nest. Unhurt.
+Both chicks are back in the nest. Unhurt.
 
 The snow leopard runs. The father isn't finished.
 
