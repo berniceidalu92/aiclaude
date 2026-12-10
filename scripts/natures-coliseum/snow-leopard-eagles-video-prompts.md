@@ -1,6 +1,6 @@
 # THEN HE CAME BACK — Video Prompts
 
-78 beats · teaser = beats 1–12 at 5 seconds, the rest 10 seconds · image-to-video · every prompt standalone · natural daylight in every beat · slow motion only on beats 58 and 69, everything else real speed
+78 beats (beat 21 is two 5-second shots, 21a and 21b) · teaser = beats 1–12 at 5 seconds, the rest 10 seconds · image-to-video · every prompt standalone · natural daylight in every beat · slow motion only on beats 58 and 69, everything else real speed
 
 **Beat 1 (TEASER)**
 [Script Segment Text]: "A snow leopard has her chick."
@@ -87,7 +87,7 @@ Video Prompt: A young male snow leopard with a thick, smoky pale-grey coat cover
 Camera Movement: Gentle telephoto push-in
 Subject Motion: The leopard watches, unmoving
 Environment Motion: Dust drifts across the rock
-Reuse: cut this from the clip(s) of Beat 21 instead of generating a new one.
+Reuse: cut this from the clip(s) of Beat 21a instead of generating a new one.
 Duration: 5 seconds
 
 **Beat 11 (TEASER)**
@@ -172,13 +172,21 @@ Subject Motion: The leopard bounds away
 Environment Motion: The eagle circles above
 Duration: 10 seconds
 
-**Beat 21**
-[Script Segment Text]: "It doesn't leave. It waits. Snow leopards are the most patient hunters in these mountains."
-Video Prompt: A young male snow leopard with a thick, smoky pale-grey coat covered in dark grey rosettes, a pale belly, pale green-grey eyes, large furry paws and a very long, thick tail pressed into a narrow crack in the rock, seen from low behind its shoulder looking up the same cliff face, its head and shoulders large and sharp in the foreground, and the eagle nest small and out of focus higher up on the same continuous rock wall in a narrow crack in a grey rock cliff below an eagle nest, in the Himalayas of Ladakh, India. Over 10 seconds, the leopard watches, unmoving; dust drifts across the rock. Camera movement: Gentle telephoto push-in. Lighting: natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade. Mood: the wait. Visual style: photorealistic wildlife documentary footage, as if filmed by a professional natural-history crew, one continuous shot in a single frame, no split screen, no collage, no panels, no inset images, 16:9 widescreen, Himalayan cliffs, snow and high meadows, natural daylight only, true-to-life colours, no rim light, no light beams, no glow, fine film grain, real-time speed unless stated, realistic animal anatomy and movement, natural physics for stones, snow, dust, feathers and fur, real footage look, no CGI, no text, no logos, no music, no human presence or vehicles, no blood, no gore.
+**Beat 21a**
+[Script Segment Text]: "It doesn't leave. It waits."
+Video Prompt: A young male snow leopard with a thick, smoky pale-grey coat covered in dark grey rosettes, a pale belly, pale green-grey eyes, large furry paws and a very long, thick tail pressed into a narrow crack in the rock, eyes fixed upward, large and sharp in the frame in a narrow crack in a grey rock cliff below an eagle nest, in the Himalayas of Ladakh, India. Over 5 seconds, the leopard watches, unmoving; dust drifts across the rock. Camera movement: Gentle telephoto push-in. Lighting: natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade. Mood: the wait. Visual style: photorealistic wildlife documentary footage, as if filmed by a professional natural-history crew, one continuous shot in a single frame, no split screen, no collage, no panels, no inset images, 16:9 widescreen, Himalayan cliffs, snow and high meadows, natural daylight only, true-to-life colours, no rim light, no light beams, no glow, fine film grain, real-time speed unless stated, realistic animal anatomy and movement, natural physics for stones, snow, dust, feathers and fur, real footage look, no CGI, no text, no logos, no music, no human presence or vehicles, no blood, no gore.
 Camera Movement: Gentle telephoto push-in
 Subject Motion: The leopard watches, unmoving
 Environment Motion: Dust drifts across the rock
-Duration: 10 seconds
+Duration: 5 seconds
+
+**Beat 21b**
+[Script Segment Text]: "Snow leopards are the most patient hunters in these mountains."
+Video Prompt: A large female golden eagle with dark brown plumage, golden-brown feathers on the back of her head and neck, a hooked grey-and-yellow beak, feathered legs and strong yellow feet with black talons on a nest of sticks feeding two golden eagle chicks covered in fluffy white down, with dark eyes and small hooked dark beaks, which squabble for food on a narrow nest ledge high on a sheer grey rock cliff, with a big nest of sticks and a long drop below, in the Himalayas of Ladakh, India. Over 5 seconds, the mother feeds, the chicks squabble; a breeze ruffles their feathers. Camera movement: Static telephoto shot. Lighting: natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade. Mood: the nest. Visual style: photorealistic wildlife documentary footage, as if filmed by a professional natural-history crew, one continuous shot in a single frame, no split screen, no collage, no panels, no inset images, 16:9 widescreen, Himalayan cliffs, snow and high meadows, natural daylight only, true-to-life colours, no rim light, no light beams, no glow, fine film grain, real-time speed unless stated, realistic animal anatomy and movement, natural physics for stones, snow, dust, feathers and fur, real footage look, no CGI, no text, no logos, no music, no human presence or vehicles, no blood, no gore.
+Camera Movement: Static telephoto shot
+Subject Motion: The mother feeds, the chicks squabble
+Environment Motion: A breeze ruffles their feathers
+Duration: 5 seconds
 
 **Beat 22**
 [Script Segment Text]: "Then the father leaves to hunt. That's all it was waiting for."

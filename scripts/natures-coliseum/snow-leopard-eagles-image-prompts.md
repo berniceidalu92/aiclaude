@@ -1,6 +1,6 @@
 # THEN HE CAME BACK — Image Prompts
 
-78 beats · teaser = beats 1–12 (5 s each) · every prompt standalone · natural daylight in every beat · slow motion only on beats 58 and 69 · teaser beats can reuse later beats' clips (see Reuse) to save credits
+78 beats (beat 21 is two 5-second shots, 21a and 21b) · teaser = beats 1–12 (5 s each) · every prompt standalone · natural daylight in every beat · slow motion only on beats 58 and 69 · teaser beats can reuse later beats' clips (see Reuse) to save credits
 
 **Beat 1 (TEASER)**
 [Script Segment Text]: "A snow leopard has her chick."
@@ -88,7 +88,7 @@ Camera Angle: Long telephoto lens, 600mm, from a hidden position across the vall
 Lighting: Natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade
 Mood: Patience
 Action: The leopard in the crack
-Reuse: cut this from the clip(s) of Beat 21 instead of generating a new one.
+Reuse: cut this from the clip(s) of Beat 21a instead of generating a new one.
 
 **Beat 11 (TEASER)**
 [Script Segment Text]: "For the father to leave."
@@ -172,13 +172,21 @@ Lighting: Natural clear mountain daylight under a deep blue sky, bright, with re
 Mood: Beaten
 Action: The leopard bounds down the rocks
 
-**Beat 21**
-[Script Segment Text]: "It doesn't leave. It waits. Snow leopards are the most patient hunters in these mountains."
-Image Prompt: A young male snow leopard with a thick, smoky pale-grey coat covered in dark grey rosettes, a pale belly, pale green-grey eyes, large furry paws and a very long, thick tail pressed into a narrow crack in the rock, seen from low behind its shoulder looking up the same cliff face, its head and shoulders large and sharp in the foreground, and the eagle nest small and out of focus higher up on the same continuous rock wall in a narrow crack in a grey rock cliff below an eagle nest, in the Himalayas of Ladakh, India. Camera: Long telephoto lens, 600mm, from a hidden position across the valley, shallow focus. Lighting: natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade. Mood: the wait. Visual style: photorealistic wildlife documentary footage, as if filmed by a professional natural-history crew, one continuous shot in a single frame, no split screen, no collage, no panels, no inset images, 16:9 widescreen, Himalayan cliffs, snow and high meadows, natural daylight only, true-to-life colours, no rim light, no light beams, no glow, fine film grain, ultra-fine micro-detail on fur, feathers, talons, rock and snow, intense and dramatic mood, real footage look, no CGI, no people or vehicles, no blood, no gore.
+**Beat 21a**
+[Script Segment Text]: "It doesn't leave. It waits."
+Image Prompt: A young male snow leopard with a thick, smoky pale-grey coat covered in dark grey rosettes, a pale belly, pale green-grey eyes, large furry paws and a very long, thick tail pressed into a narrow crack in the rock, eyes fixed upward, large and sharp in the frame in a narrow crack in a grey rock cliff below an eagle nest, in the Himalayas of Ladakh, India. Camera: Long telephoto lens, 600mm, from a hidden position across the valley, shallow focus. Lighting: natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade. Mood: the wait. Visual style: photorealistic wildlife documentary footage, as if filmed by a professional natural-history crew, one continuous shot in a single frame, no split screen, no collage, no panels, no inset images, 16:9 widescreen, Himalayan cliffs, snow and high meadows, natural daylight only, true-to-life colours, no rim light, no light beams, no glow, fine film grain, ultra-fine micro-detail on fur, feathers, talons, rock and snow, intense and dramatic mood, real footage look, no CGI, no people or vehicles, no blood, no gore.
 Camera Angle: Long telephoto lens, 600mm, from a hidden position across the valley, shallow focus
 Lighting: Natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade
 Mood: The wait
-Action: The leopard watches from the crack
+Action: The leopard in the crack
+
+**Beat 21b**
+[Script Segment Text]: "Snow leopards are the most patient hunters in these mountains."
+Image Prompt: A large female golden eagle with dark brown plumage, golden-brown feathers on the back of her head and neck, a hooked grey-and-yellow beak, feathered legs and strong yellow feet with black talons on a nest of sticks feeding two golden eagle chicks covered in fluffy white down, with dark eyes and small hooked dark beaks, which squabble for food on a narrow nest ledge high on a sheer grey rock cliff, with a big nest of sticks and a long drop below, in the Himalayas of Ladakh, India. Camera: Long telephoto lens, 600mm, from a hidden position across the valley, shallow focus. Lighting: natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade. Mood: the nest. Visual style: photorealistic wildlife documentary footage, as if filmed by a professional natural-history crew, one continuous shot in a single frame, no split screen, no collage, no panels, no inset images, 16:9 widescreen, Himalayan cliffs, snow and high meadows, natural daylight only, true-to-life colours, no rim light, no light beams, no glow, fine film grain, ultra-fine micro-detail on fur, feathers, talons, rock and snow, intense and dramatic mood, real footage look, no CGI, no people or vehicles, no blood, no gore.
+Camera Angle: Long telephoto lens, 600mm, from a hidden position across the valley, shallow focus
+Lighting: Natural clear mountain daylight under a deep blue sky, bright, with real hard shadows on the rock, true-to-life colours, real shadows, no colour grade
+Mood: The nest
+Action: The mother feeds her chicks
 
 **Beat 22**
 [Script Segment Text]: "Then the father leaves to hunt. That's all it was waiting for."

@@ -78,7 +78,7 @@ NARRATION: It's beaten. For now.
 
 ## THE WAIT (20 seconds)
 
-SHOT: TELE: the snow leopard pressed into a crack in the rock, eyes fixed on the nest; on the ledge, the chicks squabble and the mother feeds them.
+SHOT: Two 5-second shots. (21a) TELE: the snow leopard pressed into a crack in the rock, eyes fixed upward. (21b) TELE: on the ledge, the mother feeds the two chicks as they squabble.
 NARRATION: It doesn't leave. It waits. Snow leopards are the most patient hunters in these mountains.
 
 SHOT: TELE: the father launches off the ledge and soars away down the valley; the leopard's head slowly rises.
