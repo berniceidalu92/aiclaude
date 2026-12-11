@@ -37,4 +37,4 @@ Note: This is a dramatised wildlife story. Scenes are AI-generated recreations b
 snow leopard, golden eagle, snow leopard vs eagle, eagle vs snow leopard, golden eagle attack, eagle nest, eagle chicks, snow leopard hunting, himalayan marmot, himalayas, ladakh wildlife, animal battles, predator vs prey, wildlife documentary, nature documentary, natures coliseum
 
 ## Pinned comment
-Did you think the father would make it back in time? Subscribe and tell me below 👇
+Did you think the father would make it back in time? Tell me below 👇
